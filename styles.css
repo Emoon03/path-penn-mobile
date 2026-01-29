@@ -1,0 +1,125 @@
+/* ---- Base ---- */
+* { box-sizing: border-box; }
+
+:root {
+  --red: #b33a3a;
+  --red-dark: #a23333;
+  --bg: #d9f6f7;
+  --tile: #ffffff;
+  --text: #111111;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+  background: #f2f2f2;
+  display: grid;
+  place-items: center;
+}
+
+/* ---- Phone frame ---- */
+.phone {
+  width: 320px;
+  height: 720px;
+  background: var(--bg);
+  border-radius: 22px;
+  border: 1px solid #2b2b2b;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  overflow: hidden;
+  position: relative;
+}
+
+/* ---- Top bar ---- */
+.topbar {
+  height: 74px;
+  background: var(--red);
+  color: #fff;
+  display: grid;
+  grid-template-columns: 56px 1fr 56px;
+  align-items: center;
+  padding: 0 10px;
+}
+
+.title {
+  margin: 0;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.topbar-spacer { width: 56px; }
+
+.icon-btn {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: #fff;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  cursor: default; /* static mock */
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+}
+
+/* ---- Main screen ---- */
+.screen {
+  height: calc(100% - 74px - 86px);
+  padding: 34px 24px 0 24px; /* similar spacing to the screenshot */
+}
+
+.tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+}
+
+.tile {
+  background: var(--tile);
+  border-radius: 16px;
+  height: 126px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.06);
+}
+
+.tile-text {
+  color: var(--text);
+  font-weight: 600;
+  font-size: 14px;
+  text-align: center;
+  line-height: 1.15;
+}
+
+/* ---- Bottom bar ---- */
+.bottombar {
+  height: 86px;
+  background: var(--red);
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  padding: 0 22px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.nav-btn {
+  border: 0;
+  background: transparent;
+  color: #fff;
+  height: 54px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  cursor: default; /* static mock */
+}
+
+.nav-icon {
+  width: 30px;
+  height: 30px;
+}
